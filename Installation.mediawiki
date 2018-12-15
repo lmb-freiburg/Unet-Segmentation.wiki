@@ -30,7 +30,7 @@ Download and install U-Net (assumed destination directory /home/ubuntu)
  wget https://lmb.informatik.uni-freiburg.de/resources/opensource/unet/caffe_unet_package_16.04_gpu_no_cuDNN.zip
  unzip caffe_unet_package_16.04_gpu_no_cuDNN.zip
 
-Update your environment variables to include path and libarary path to your U-Net installation. The following code is only meant as basic guide, depending on the contents of your current .bashrc it might work or not. Make sure that the following lines end up in a section that is read in non-interactive mode!
+Update your environment variables to include path and library path to your U-Net installation. The following code is only meant as basic guide, depending on the contents of your current .bashrc it might work or not. Make sure that the following lines end up in a section that is read in non-interactive mode!
  cp ~/.bashrc ~/.bashrc~ # Just to be sure, backup your current .bashrc first
  echo "export UNET_PATH=${unet_base}/caffe_unet_package_16.04_gpu_no_cuDNN" >> ~/.bashrc
  echo "export PATH=$PATH:${UNET_PATH}/bin" >> ~/.bashrc
