@@ -47,7 +47,7 @@ If you want to install the CPU-only version or the version with cuDNN enabled ch
 
 == U-Net Client (Fiji Plugin) ==
 
-* Install Fiji from [http://www.fiji.sc].
+* Download and install Fiji according to [http://www.fiji.sc].
 * Start FiJi and go to Help->Update...->Manage update sites
 * Select "U-Net Segmentation" update site
 * Add update site->Close->Apply Changes (then restart FiJi)
