@@ -3,21 +3,23 @@ Please visit https://lmb.informatik.uni-freiburg.de/resources/opensource/unet fo
 = Installation =
 
 == Prerequisites ==
-You need a computer for runnning the U-Net server (caffe_unet backend) and a computer running the frontend (ImageJ with our U-Net Segmentation plugin). You can run frontend and backend on the same computer if desired.
+You need a computer for running the U-Net server (caffe_unet backend) and a computer running the frontend (ImageJ with our U-Net Segmentation plugin). You can run frontend and backend on the same computer if desired.
 
 === U-Net Server requirements: ===
 
 * Linux OS (Ubuntu 16.04 recommended to use binary distribution from the [U-Net project page](https://lmb.informatik.uni-freiburg.de/resources/opensource/unet))
-* (recommended) NVIDIA GPU (e.g. TitanX, GTX1080, GTX980 or similar) for faster runtimes; Requires CUDA >=8.0 (Additionally cuDNN is highly recommended especially for 3D applications)
-* (optional) Mathworks MATLAB (TM) R2015a or newer for finetuning of 3D models
+* (recommended) NVIDIA GPU (minimum CC 3.0, i.e. MAXWELL architecture) (e.g. TitanX, GTX1080, GTX980 or similar) for faster runtimes; Requires CUDA >=8.0 (Additionally cuDNN is highly recommended especially for 3D applications)
+* (optional) Mathworks MATLAB (TM) R2015a or newer for generating memory usage tables
 
 === Frontend (Client) requirements: ===
 
-* Linux, Windows or MacOS (requires Java 8)
+* Linux, Windows or MacOS (requires Java 8) running Fiji
 
-== U-Net Server (caffe_unet) ==
+== U-Net Server (caffe_unet) on Ubuntu ==
 
-=== Binary Installation on Ubuntu 16.04 with GPU without cuDNN ===
+=== Prerequisite: CUDA Toolkit and optionally cuDNN installation ===
+
+We provide binary versions of caffe_unet for Ubuntu 16.04 with CUDA 8.0.61 (and cuDNN 7) support. At time of writing, installation of cuDNN requires free-of-charge registration as nVidia developer to download the corresponding deb package or tarball.
 
 Install CUDA Toolkit 8.0.61
  wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_8.0.61-1_amd64.deb
@@ -25,6 +27,8 @@ Install CUDA Toolkit 8.0.61
  sudo apt-get update
  sudo apt-get install -y cuda unzip
  sudo apt-get clean
+
+If you want to use a different OS or CUDA version please refer to the [https://developer.nvidia.com/cuda-downloads nVidia Download site] for download and installation instructions.
 
 Download and install U-Net (assumed destination directory /home/ubuntu)
  export unet_base="/home/ubuntu"
