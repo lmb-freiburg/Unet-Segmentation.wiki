@@ -5,4 +5,3 @@ In principle yes, but the pre-built binaries require at least compute capability
  set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++11")
 
 to CMakeLists.txt but, think about a more recent GPU, a GTX1080 is quite cheap!
- 
