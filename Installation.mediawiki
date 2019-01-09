@@ -61,7 +61,7 @@ Download and apply our caffe_unet patch
 Configure and build caffe_unet
  mkdir x86_64
  cd x86_64
- cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=${unetbase}/.local -DUSE_OPENCV=OFF -DUSE_LEVELDB=OFF -DUSE_LMDB=OFF -DBUILD_python=OFF -DBUILD_python_layer=OFF -DCUDA_ARCH_NAME=Manual -DCUDA_ARCH_BIN="30 35 50 60 61"  -DCUDA_ARCH_PTX="30" ..
+ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=${unet_base}/.local -DUSE_OPENCV=OFF -DUSE_LEVELDB=OFF -DUSE_LMDB=OFF -DBUILD_python=OFF -DBUILD_python_layer=OFF -DCUDA_ARCH_NAME=Manual -DCUDA_ARCH_BIN="30 35 50 60 61"  -DCUDA_ARCH_PTX="30" ..
  make -j16 install
 
 Update your environment variables to include path and library path to your U-Net installation by inserting the following lines into your .bashrc (assuming your shell is bash). Place them in a section that is executed in non-interactive mode, i.e. before any checks whether a pseudo terminal is available.
