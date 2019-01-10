@@ -7,7 +7,7 @@ You need a computer for running the U-Net server (caffe_unet backend) and a comp
 
 === U-Net Server requirements: ===
 
-* Linux OS (Ubuntu 16.04 recommended to use binary distribution from the [https://lmb.informatik.uni-freiburg.de/resources/opensource/unet U-Net project page]
+* Linux OS (Ubuntu 16.04 recommended to use binary distribution from the [https://lmb.informatik.uni-freiburg.de/resources/opensource/unet U-Net project page])
 * (recommended) NVIDIA GPU (minimum CC 3.0, i.e. MAXWELL architecture) (e.g. TitanX, GTX1080, GTX980 or similar) for faster runtimes; Requires CUDA >=8.0 (Additionally cuDNN is highly recommended especially for 3D applications)
 * (optional) Mathworks MATLAB (TM) R2015a or newer for generating memory usage tables
 
