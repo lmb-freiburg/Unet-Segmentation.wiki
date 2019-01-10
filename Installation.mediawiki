@@ -32,14 +32,13 @@ If you want to use a different OS or CUDA version please refer to the [https://d
 
 === caffe_unet Installation from pre-built binaries ===
 
-Download and install U-Net (assumed destination directory /home/ubuntu)
- export unet_base="/home/ubuntu"
- cd ${unet_base}
+Download and install U-Net (assumed destination directory ~/caffe_unet_package_16.04_gpu_no_cuDNN)
+ cd ~
  wget https://lmb.informatik.uni-freiburg.de/resources/opensource/unet/caffe_unet_package_16.04_gpu_no_cuDNN.zip
  unzip caffe_unet_package_16.04_gpu_no_cuDNN.zip
 
 Update your environment variables to include path and library path to your U-Net installation by inserting the following lines into your .bashrc (assuming your shell is bash). Place them in a section that is executed in non-interactive mode, i.e. before any checks whether a pseudo terminal is available.
- export UNET_PATH="${unet_base}/caffe_unet_package_16.04_gpu_no_cuDNN"
+ export UNET_PATH="${HOME}/caffe_unet_package_16.04_gpu_no_cuDNN"
  export PATH="$PATH:${UNET_PATH}/bin"
  export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:${UNET_PATH}/lib:{UNET_PATH}/extlib"
 
@@ -49,7 +48,6 @@ If you want to install the CPU-only version or the version with cuDNN enabled ch
 
 Checkout revision 99bd99795d of the caffe BVLC master branch
  export unet_base="/home/ubuntu"
- cd ${unet_base}
  git clone https://github.com/BVLC/caffe.git
  cd caffe
  git checkout 99bd99795dcdf0b1d3086a8d67ab1782a8a08383
@@ -65,7 +63,7 @@ Configure and build caffe_unet
  make -j install
 
 Update your environment variables to include path and library path to your U-Net installation by inserting the following lines into your .bashrc (assuming your shell is bash). Place them in a section that is executed in non-interactive mode, i.e. before any checks whether a pseudo terminal is available.
- export UNET_PATH="${unet_base}/.local"
+ export UNET_PATH="${HOME}/.local"
  export PATH="$PATH:${UNET_PATH}/bin"
  export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:${UNET_PATH}/lib"
 
