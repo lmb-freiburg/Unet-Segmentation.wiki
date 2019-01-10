@@ -70,7 +70,7 @@ Update your environment variables to include path and library path to your U-Net
  export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:${UNET_PATH}/lib"
 
 Also ensure that your .bashrc is loaded for login shells, i.e. one of ~/.bash_profile, ~/.bash_login or ~/.profile exists and contains a line sourcing your .bashrc. If no such file exists, you can easily create it using
- echo ". ~/.bashrc" > .bash_profile
+ echo ". ~/.bashrc" > ~/.bash_profile
 
 Consult the bash manual pages for more information.
 
