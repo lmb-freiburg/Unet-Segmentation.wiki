@@ -47,16 +47,16 @@ If you want to install the CPU-only version or the version with cuDNN enabled ch
 
 === caffe_unet Installation from source ===
 
-Checkout revision d1208db of the caffe BVLC master branch
+Checkout revision 99bd99795d of the caffe BVLC master branch
  export unet_base="/home/ubuntu"
  cd ${unet_base}
  git clone https://github.com/BVLC/caffe.git
  cd caffe
- git checkout d1208dbf313698de9ef70b3362c89cfddb51c520
+ git checkout 99bd99795dcdf0b1d3086a8d67ab1782a8a08383
 
 Download and apply our caffe_unet patch
- wget https://lmb.informatik.uni-freiburg.de/lmbsoft/unet/caffe_unet.patch
- git apply caffe_unet.patch
+ wget https://lmb.informatik.uni-freiburg.de/lmbsoft/unet/caffe_unet_99bd99_20190109.patch
+ git apply caffe_unet_99bd99_20190109.patch
 
 Configure and build caffe_unet
  mkdir x86_64
@@ -68,6 +68,11 @@ Update your environment variables to include path and library path to your U-Net
  export UNET_PATH="${unet_base}/.local"
  export PATH="$PATH:${UNET_PATH}/bin"
  export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:${UNET_PATH}/lib"
+
+Also ensure that your .bashrc is loaded for login shells, i.e. any of ~/.bash_profile, ~/.bash_login or ~/.profile exist and contain a line sourcing your .bashrc. If no such file exists, you can easily create it using
+ echo ". ~/.bashrc" > .bash_profile
+
+Consult the bash manual pages for more information.
 
 == U-Net Client (Fiji Plugin) ==
 
