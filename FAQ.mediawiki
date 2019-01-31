@@ -8,4 +8,6 @@ to CMakeLists.txt. This is required because many libraries in Ubuntu 18.04 are b
 
 = Can I use my Windows machine as U-Net server? =
 
+Short answer: No!
+
 Currently the caffe_unet backend only runs on Linux. caffe_unet is CMake-based, thus you can try to build it using MSVC or mingw for Windows OS. The plugin should work as expected with the Windows build, but without guarantees, it has never been tried! Snapshotting of finetuning processes won't work, because it relies on the Linux kill command for process communication.
