@@ -11,3 +11,9 @@ to CMakeLists.txt. This is required because many libraries in Ubuntu 18.04 are b
 Short answer: No!
 
 Currently the caffe_unet backend only runs on Linux. caffe_unet is CMake-based, thus you can try to build it using MSVC or mingw for Windows OS. The plugin should work as expected with the Windows build, but without guarantees, it has never been tried! Snapshotting of finetuning processes won't work, because it relies on the Linux kill command for process communication.
+
+= Can I run the U-Net server in a virtualbox environment? =
+
+Short answer: No!
+
+The virtualization does not allow to fully access all required GPU capabilities. Virtualization must provide information on which parts of the hardware are used by which system. For this virtualbox uses a virtual graphics driver, which cannot be replaced by a "normal" nvidia driver which is not aware of the host system in a virtual environment. For Linux hosts you can theoretically entirely disable the GPU on the host and give dedicated access to the virtual guest system, so that no sharing-issues occur, but I never heard of someone really making this work. On Windows it is simply impossible, because if the Windows OS finds hardware it will use it...
